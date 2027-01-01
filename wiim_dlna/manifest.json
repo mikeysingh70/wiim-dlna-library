@@ -1,0 +1,14 @@
+{
+  "type": "music",
+  "domain": "wiim_dlna",
+  "stage": "alpha",
+  "name": "WiiM DLNA Library",
+  "description": "Browse and play music hosted by a WiiM or another UPnP ContentDirectory server.",
+  "codeowners": ["@mikeysingh70"],
+  "provides": ["track"],
+  "requirements": [],
+  "documentation": "https://github.com/mikeysingh70/wiim-dlna-library#readme",
+  "support_url": "https://github.com/mikeysingh70/wiim-dlna-library/issues",
+  "min_server_version": "2.11",
+  "multi_instance": true
+}
