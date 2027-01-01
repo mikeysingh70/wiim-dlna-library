@@ -1,0 +1,6 @@
+{
+  "manifest": {
+    "name": "WiiM DLNA Library",
+    "description": "Browse and play music hosted by a WiiM or another UPnP ContentDirectory server."
+  }
+}
