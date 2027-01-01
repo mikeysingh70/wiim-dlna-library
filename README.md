@@ -19,7 +19,7 @@ Albums, artists, playlists, and server-side search are not yet synchronized as t
 
 This provider is distributed through the Music Assistant community catalog. Enable the community catalog in Music Assistant's Marketplace, then install **WiiM DLNA Library**. Add a provider instance with the WiiM's host and port (the default is `192.168.1.199:8200`).
 
-Catalog admission is pending. Until admission, the provider can be loaded only by a Music Assistant development server using this repository as a provider repository.
+For standard installation, install it from the Music Assistant community catalog once it appears in your server's Marketplace. Before it appears there, it can be loaded from this repository by a Music Assistant development server.
 
 ## Network notes
 
